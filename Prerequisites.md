@@ -2,6 +2,10 @@ These prerequisites **should be completed before the start of the first session*
 
 The OS used for this workshop is Ubuntu 18.04 LTS. You should have this installed on your machine (not in a virtual machine). I do not help anyone with other operating systems (too much work to make other systems function).
 
+# Study some python and c++
+
+We will use a bit of python and probably a bit of c++ as well. If you're not familiar with any of those you should try to complete some online tutorials before the workshop.
+
 # Create an account on github
 
 If you already have an account skip this step.
