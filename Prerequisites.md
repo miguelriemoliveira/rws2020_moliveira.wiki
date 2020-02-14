@@ -1,10 +1,18 @@
 These prerequisites **should be completed before the start of the first session**. If you did not do this beforehand then you will probably not be able to keep up with the pace.
 
+The OS used for this workshop is Ubuntu 18.04 LTS. You should have this installed on your machine (not in a virtual machine). I do not help anyone with other operating systems (too much work to make other systems function).
+
 # Create an account on github
 
 If you already have an account skip this step.
 
     https://github.com/
+
+# Install pycharm and clion (Recommended)
+
+It is possible to get this software using an academic license, see [https://www.jetbrains.com/student/](https://www.jetbrains.com/student/)
+
+There is a tutorial on how to setup CLion for ROS, check [https://www.jetbrains.com/help/clion/ros-setup-tutorial.html](https://www.jetbrains.com/help/clion/ros-setup-tutorial.html).
 
 # Install ROS 
 
@@ -26,8 +34,4 @@ Use the catkin (and not rosbuild) to build your packages
 
 You can skip the python tutorials if you wish.
 
-# Install pycharm and clion (Recommended)
 
-It is possible to get this software using an academic license, see [https://www.jetbrains.com/student/](https://www.jetbrains.com/student/)
-
-There is a tutorial on how to setup CLion for ROS, check [https://www.jetbrains.com/help/clion/ros-setup-tutorial.html](https://www.jetbrains.com/help/clion/ros-setup-tutorial.html).
