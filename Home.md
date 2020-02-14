@@ -7,9 +7,9 @@ March 2020
 
 In this workshop each participant will develop his own software module. Each module represents a player which will play a game according to the code written by the participant. 
 
-The game is called **Team Hunt**. Check [here](https://github.com/miguelriemoliveira/rws2020/wiki/Game-description) for a description of the game 
+The game is called **Team Hunt**. Check [here](https://github.com/miguelriemoliveira/rws2020_moliveira/wiki/Game-description) for a description of the game 
 
-Don't forget to **select your team** [Here](https://github.com/miguelriemoliveira/rws2020/wiki/Teams)
+Don't forget to **select your team** [Here](https://github.com/miguelriemoliveira/rws2020_moliveira/wiki/Teams)
 
 # What we will learn to use from ROS
 
