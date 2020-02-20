@@ -7,5 +7,4 @@ Miguel Riem de Oliveira, mriem@ua.pt
 Name  | email | Institution
 --------- | --------  | -------- 
 Miguel Oliveira | mriem@ua.pt | UA
-Ruben Costa | rubencosta@ua.pt | UA
-Rui Costa | ruipcosta@ua.pt | UA
+Manuel Gomes | manuelgomes@ua.pt | UA
