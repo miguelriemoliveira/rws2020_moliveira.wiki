@@ -3,6 +3,7 @@
 Name | Player name(*) | Github repository
 -------- | ---------| --------
 Miguel Oliveira | moliveira | https://github.com/miguelriemoliveira/rws2020_moliveira
+João Figueiredo | jfigueiredo | https://github.com/joaofigueiredo22/rws2020_jfigueiredo
 
 # Team Green
 
