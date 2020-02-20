@@ -15,3 +15,4 @@ Rui Costa | ruipcosta@ua.pt | UA
 David Almeida | dalmeida@ua.pt | UA
 Sergio Inacio | inaciose@gmail.com | none
 Diogo Figueiredo | diogof@ua.pt | UA
+João Figueiredo | joaopfigueiredo@ua.pt | UA
