@@ -8,6 +8,7 @@ Miguel Oliveira | moliveira | https://github.com/miguelriemoliveira/rws2020_moli
 
 Name | Player name(*) | Github repository
 -------- | ---------| --------
+Ruben Costa | rdcosta | https://github.com/rubendfcosta/rws2020_rcosta
 
 
 
