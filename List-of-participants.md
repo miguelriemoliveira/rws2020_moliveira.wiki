@@ -8,3 +8,4 @@ Name  | email | Institution
 --------- | --------  | -------- 
 Miguel Oliveira | mriem@ua.pt | UA
 Ruben Costa | rubencosta@ua.pt | UA
+Rui Costa | ruipcosta@ua.pt | UA
