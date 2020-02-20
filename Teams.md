@@ -11,7 +11,7 @@ Manuel Gomes | mgomes | https://github.com/marthorthegrey/rws2020_mgomes
 
 Name | Player name(*) | Github repository
 -------- | ---------| --------
-Ruben Costa | rdcosta | https://github.com/rubendfcosta/rws2020_rcosta
+Ruben Costa | rdcosta | https://github.com/rubendfcosta/rws2020_rdcosta
 Diogo Figueiredo | dfigueiredo | https://github.com/DiogoF9/rws2020_dfigueiredo
 Diego Nunes | dnunes | https://github.com/diegosaraivanunes/rws2020_dnunes
 Rui Costa | rcosta | https://github.com/ruipcosta/rws2020_rcosta
