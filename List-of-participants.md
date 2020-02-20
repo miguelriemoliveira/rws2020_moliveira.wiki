@@ -12,3 +12,4 @@ Francisco Curado | fcurado@ua.pt | UA
 Diego Nunes | diegonunes@ua.pt | UA
 Ruben Costa | rubencosta@ua.pt | UA
 Rui Costa | ruipcosta@ua.pt | UA
+David Almeida | dalmeida@ua.pt | UA
