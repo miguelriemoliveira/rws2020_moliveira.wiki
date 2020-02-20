@@ -16,7 +16,7 @@ Ruben Costa | rdcosta | https://github.com/rubendfcosta/rws2020_rcosta
 
 Name | Player name(*) | Github repository
 -------- | ---------| --------
-Manuel Gomes | mgomes | https://github.com/marthorthegrey/rws2020_mgomes
+David Almeida | dalmeida@ua.pt | UA
 
 
 (*) Should abide to the ROS naming rules and the conventions defined for this game. Example, 
