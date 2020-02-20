@@ -9,3 +9,4 @@ Name  | email | Institution
 Miguel Oliveira | mriem@ua.pt | UA
 Manuel Gomes | manuelgomes@ua.pt | UA
 Francisco Curado | fcurado@ua.pt | UA
+Diego Nunes | diegonunes@ua.pt | UA
