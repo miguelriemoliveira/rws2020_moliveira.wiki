@@ -16,3 +16,4 @@ David Almeida | dalmeida@ua.pt | UA
 Sergio Inacio | inaciose@gmail.com | none
 Diogo Figueiredo | diogof@ua.pt | UA
 João Figueiredo | joaopfigueiredo@ua.pt | UA
+Tiago Ávila | tiagoavila44@ua.pt | UA
