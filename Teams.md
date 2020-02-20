@@ -11,14 +11,14 @@ Name | Player name(*) | Github repository
 -------- | ---------| --------
 Ruben Costa | rdcosta | https://github.com/rubendfcosta/rws2020_rcosta
 Diogo Figueiredo | dfigueiredo | https://github.com/DiogoF9/rws2020_dfigueiredo
-
+Diego Nunes | dnunes | https://github.com/diegosaraivanunes/rws2020_dnunes
 
 # Team Blue
 
 Name | Player name(*) | Github repository
 -------- | ---------| --------
 David Almeida | dalmeida@ua.pt | https://github.com/dalmeida97/rws2020_dalmeida
-Francisco Curado | fcurado@ua.pt | https://github.com/fcurado/rws2020_fcurado
+Francisco Curado | fcurado@ua.pt | UA
 
 (*) Should abide to the ROS naming rules and the conventions defined for this game. Example, 
 if you are called **f**irstname **lastname**, your player name should be **player_flastname**. 
