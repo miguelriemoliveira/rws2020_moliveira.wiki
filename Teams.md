@@ -20,7 +20,7 @@ Diego Nunes | dnunes | https://github.com/diegosaraivanunes/rws2020_dnunes
 Name | Player name(*) | Github repository
 -------- | ---------| --------
 David Almeida | dalmeida@ua.pt | https://github.com/dalmeida97/rws2020_dalmeida
-Francisco Curado | fcurado@ua.pt | UA
+Francisco Curado | fcurado@ua.pt | https://github.com/fcurado/rws2020_fcurado
 
 (*) Should abide to the ROS naming rules and the conventions defined for this game. Example, 
 if you are called **f**irstname **lastname**, your player name should be **player_flastname**. 
