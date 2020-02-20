@@ -21,7 +21,8 @@ Rui Costa | rcosta | https://github.com/ruipcosta/rws2020_rcosta
 Name | Player name(*) | Github repository
 -------- | ---------| --------
 David Almeida | dalmeida | https://github.com/dalmeida97/rws2020_dalmeida
-Francisco Curado | fcurado | https://github.com/fcurado/rws2020_fcurado
+Francisco Curado | fcurado@ua.pt | UA
+Tiago Ávila | tavila | https://github.com/Tisila/rws2020_tavila.git
 
 (*) Should abide to the ROS naming rules and the conventions defined for this game. Example, 
 if you are called **f**irstname **lastname**, your player name should be **player_flastname**. 
