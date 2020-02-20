@@ -10,7 +10,7 @@ João Figueiredo | jfigueiredo | https://github.com/joaofigueiredo22/rws2020_jfi
 Name | Player name(*) | Github repository
 -------- | ---------| --------
 Ruben Costa | rdcosta | https://github.com/rubendfcosta/rws2020_rcosta
-
+Diogo Figueiredo | dfigueiredo | https://github.com/DiogoF9/rws2020_dfigueiredo
 
 
 # Team Blue
