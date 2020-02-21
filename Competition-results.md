@@ -6,7 +6,6 @@ To be filled ...
 
 Date 22/02/2019  | Red | Green | Blue | Winner / Best Hunter
 ------------- | ----| ---- | ---- | ----
-Game 1: 22/02/2019 15:17| 1 | -1 | -3 | Red
-
+Game 2: 21/02/2019 10:50 | 7 | -18 | -4 | Red
 
 
