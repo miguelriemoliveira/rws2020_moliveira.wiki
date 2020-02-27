@@ -13,11 +13,13 @@ Game 4: 21/02/2019 12:42 | -5 | -17 | -5 | Red&Blue
 Game 5: 21/02/2019 12:47 | -2 | -2 | 5 | Blue
 Game 6: 21/02/2019 12:52 | 16 | -6 | -4 | Red
 Game 7: 21/02/2019 12:56 | 6 | -7 | 1 | Red
+Game 8: 27/02/2019 16:12 | -5 | 10 | 3 | Green
+Game 9: 27/02/2019 16:13 | -2 | -16 | 9 | Blue
 
 
 # ScoreBoard
 Teams | Matches Won
 ------ | -----------
 Red | 5
-Blue | 3
-Green | 0
+Blue | 4
+Green | 1
